@@ -9,9 +9,9 @@
   "author": "Chavy <chavyleung@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "crypto-js": "^4.0.0",
+    "crypto-js": "^4.2.0",
     "got": "^11.5.1",
-    "http-server": "^0.12.3",
-    "tough-cookie": "^4.0.0"
+    "http-server": "^14.1.1",
+    "tough-cookie": "^4.1.3"
   }
 }
